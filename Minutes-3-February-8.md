@@ -4,14 +4,14 @@ New Business:
 
 Set up the tasks for each person and who will be front end, back end
 
-Arshad - Github manager + front-end supporter
-Tusman - Front-end
-Pam - Back-end
-Zack - Back-end
-Brandon - Back-end
-Laurie - Front-end
-Taj - Back-end
-Yan Ming - Back-end
+     Arshad - Github manager + front-end supporter
+     Tusman - Front-end
+     Pam - Back-end
+     Zack - Back-end
+     Brandon - Back-end
+     Laurie - Front-end
+     Taj - Back-end
+     Yan Ming - Back-end
 
 Tasks to complete for Sprint 2:
 
