@@ -1,1 +1,1 @@
-![](https://github.com/85Arshad/Soen341Project/blob/master/Capture.PNG)
+![](https://github.com/85Arshad/Soen341Project/blob/master/new.PNG)
