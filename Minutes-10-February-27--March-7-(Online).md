@@ -12,7 +12,7 @@ Discussion of front-end design and other lingering visual issues
 * - Color scheme changes to match the theme of the project and resemble the initial plan
 
 #surgeons_back_end
-* - Discussion of collections
+* - Discussion of collections (user, rings and events)
 * - Discussing routing issues (noteably with the forgot my password page)
 * - Discussing future plans for layout of templates and configuration
 
