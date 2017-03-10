@@ -1,4 +1,4 @@
-Discussions are divided into 3 main sections
+Discussions are divided into 3 main sections <br/>
 ![](https://cdn.discordapp.com/attachments/227641064549384193/289595611114897408/unknown.png)
 
 #general
