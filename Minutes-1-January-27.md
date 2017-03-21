@@ -1,5 +1,5 @@
 Welcome to the SOEN-341-Project wiki!
-# Meeting 1, at 12:55 - 1:15pm : 
+# Meeting 1, at 12:55 - 1:15pm
 
 New business:
 Proposed two ideas; more user friendly merger of myConcordia and Moodle, second idea was a web app that can find or create study rooms to study for a course of your choice.
