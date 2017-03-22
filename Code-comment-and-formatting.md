@@ -19,6 +19,6 @@ methodName(){
 For templates, opening and closing tags (Ex: {{#if}} and {{/if}}) must be aligned, everything inside must be indented
 <pre>
 {{#each}}
-    {{rings}} 
+    {{TemplateName}} 
 {{/each}}
 </pre>
