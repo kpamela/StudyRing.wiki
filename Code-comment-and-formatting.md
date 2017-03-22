@@ -17,9 +17,8 @@ methodName(){
 }
 <br/><br/>
 For templates, opening and closing tags (Ex: {{#if}} and {{/if}}) must be aligned, everything inside must be indented
-<br/>
+<pre>
 {{#each}}
-<br/>
-<pre> {{rings}} </pre>
-<br/>
+    {{rings}} 
 {{/each}}
+</pre>
