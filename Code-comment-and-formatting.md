@@ -20,6 +20,6 @@ For templates, opening and closing tags (Ex: {{#if}} and {{/if}}) must be aligne
 <br/>
 {{#each}}
 <br/>
-    {{rings}}
+.    {{rings}}
 <br/>
 {{/each}}
