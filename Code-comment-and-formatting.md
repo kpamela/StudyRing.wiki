@@ -11,11 +11,15 @@
 **Code formatting**
 * Include comments where necessary only. Proper use of identifiers should be appropriate enough to understand most code.
 * **_Braces and bracket format_**
-
+<br/>
 methodName(){
+<br/>
 }
-
+<br/><br/>
 For templates, opening and closing tags (Ex: {{#if}} and {{/if}}) must be aligned, everything inside must be indented
+<br/>
 {{#each}}
+<br/>
     {{rings}}
+<br/>
 {{/each}}
