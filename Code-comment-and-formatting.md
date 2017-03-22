@@ -7,3 +7,15 @@
 * Back end file names are not capitalized
 * Template names are capitalized
 * Method names and variables int follow the same regular convention
+
+**Code formatting**
+* Include comments where necessary only. Proper use of identifiers should be appropriate enough to understand most code.
+* **_Braces and bracket format_**
+
+methodName(){
+}
+
+For templates, opening and closing tags (Ex: {{#if}} and {{/if}}) must be aligned, everything inside must be indented
+{{#each}}
+    {{rings}}
+{{/each}}
