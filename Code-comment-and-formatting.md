@@ -25,12 +25,12 @@ For templates, opening and closing tags (Ex: {{#if}} and {{/if}}) must be aligne
 
 * Templates should be formatted with a title, description, functions and subtemplates if it applies.
 <pre>
-<!--
+
 ________________________________________________________________________________
                                 ****Template name****
 Description: 
 Subtemplates:
 Functions: 
 ________________________________________________________________________________
--->
+
 </pre>
