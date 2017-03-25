@@ -3,7 +3,7 @@ These minutes are a recap of all of the discussions that we have had in person a
 
 New Business:
 
-* Removed the custom.cs page and used the style tag (.styl) instead for formatting
+* Removed the custom.css page and used the style tag (.styl) instead for formatting
 * Added comments to every page and are using the same format for all files
 * Fixed a bug with the spacing for the Forum tab
 * Added an alert prompt for the user input and if its true (successful login) then react accordingly
