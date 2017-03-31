@@ -9,8 +9,8 @@ Condense all the minutes into one document
 Need to organize our folders to match the architecture diagrams
 
 For the testing will be done by the following group members:
-Sprint 1 - Pam & Brandon
-Sprint 2 - Taj & Laurie
-Sprint 3 - Zack & Tusman
-Sprint 4 - Yan Ming & Arshad
-Sprint 5 - All
+* Sprint 1 - Pam & Brandon
+* Sprint 2 - Taj & Laurie
+* Sprint 3 - Zack & Tusman
+* Sprint 4 - Yan Ming & Arshad
+* Sprint 5 - All
