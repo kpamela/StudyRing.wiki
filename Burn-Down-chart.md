@@ -1,5 +1,5 @@
 Sprint 5 (Burndown Chart)
-![](https://github.com/85Arshad/Soen341Project/blob/master/burndown.PNG)
+![](https://github.com/85Arshad/Soen341Project/blob/master/sprint5.PNG)
 
 ![](https://github.com/85Arshad/Soen341Project/blob/master/sprint4.1.PNG)
 
