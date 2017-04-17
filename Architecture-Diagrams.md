@@ -1,5 +1,7 @@
 #Logical view
-![Logical diagram of general flow of events](https://cdn.discordapp.com/attachments/277135171570892800/289771575023108097/unknown.png)
+![UML Diagram]
+(https://cdn.discordapp.com/attachments/277135171570892800/303652309949480980/unknown.png)
+![Logical block diagram of general flow of events](https://cdn.discordapp.com/attachments/277135171570892800/289771575023108097/unknown.png)
 * Arrows: navigation
 * Lines: templates contained within the template
 
