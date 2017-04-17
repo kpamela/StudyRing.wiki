@@ -1,7 +1,7 @@
 #Logical view
 <h2> UML Diagram </h2>
 
-![](http://pasteboard.co/5x3cgiCY5.png)
+![](https://cdn.pbrd.co/images/5x3cgiCY5.png)
 
 <h2>Logical block diagram of general flow of events</h2>
 ![](https://cdn.discordapp.com/attachments/277135171570892800/289771575023108097/unknown.png)
