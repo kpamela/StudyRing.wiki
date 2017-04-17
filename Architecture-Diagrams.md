@@ -10,7 +10,7 @@
 
 #MVC Architecture
 
-![MVC Architecture diagram for the general flow of events]
-(https://cdn.discordapp.com/attachments/272067826917834762/289814626999468032/New-Mind-Map.jpg)
+<h2> MVC Architecture diagram for the general flow of events </h2>
+![](https://cdn.discordapp.com/attachments/272067826917834762/289814626999468032/New-Mind-Map.jpg)
 * Arrows: naviation
 * Lines: templates contained within the template
