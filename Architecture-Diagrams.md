@@ -1,6 +1,6 @@
 #Logical view
 <h2> UML Diagram </h2>
-![UML Diagram](https://cdn.discordapp.com/attachments/277135171570892800/303652309949480980/unknown.png)
+![](https://cdn.discordapp.com/attachments/277135171570892800/303652309949480980/unknown.png)
 
 <h2>Logical block diagram of general flow of events</h2>
 ![](https://cdn.discordapp.com/attachments/277135171570892800/289771575023108097/unknown.png)
